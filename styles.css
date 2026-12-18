@@ -387,7 +387,55 @@ img {
   box-shadow: 0 8px 24px rgba(34, 211, 238, 0.12);
 }
 
-/* ── Stats ── */
+/* ── Practice areas (replaces metric counters) ── */
+.practice {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 2.75rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border);
+  list-style: none;
+}
+
+.practice li {
+  padding: 1.15rem 1.15rem 1.2rem;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border);
+}
+
+.practice-kicker {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 0.4rem;
+}
+
+.practice h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.4rem;
+}
+
+.practice p:last-child {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.project-kicker {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+}
+
+/* ── Stats (unused; kept for older markup) ── */
 .hero-stats {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -665,7 +713,8 @@ img {
 .highlight-icon--edu {
   background: rgba(52, 211, 153, 0.08);
   border: 1px solid rgba(52, 211, 153, 0.2);
-  font-size: 1rem;
+  font-size: 0.68rem;
+  letter-spacing: -0.03em;
 }
 
 /* ── Career Journey ── */
@@ -1625,6 +1674,7 @@ img {
 
 /* ── Responsive ── */
 @media (max-width: 900px) {
+  .practice,
   .hero-stats {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1743,6 +1793,7 @@ img {
 }
 
 @media (max-width: 480px) {
+  .practice,
   .hero-stats {
     grid-template-columns: 1fr;
   }

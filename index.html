@@ -6,7 +6,6 @@
   <meta name="description" content="Atul Mishra — Staff Agentic Engineer at Zinnia. Designs production agent systems: codebase knowledge graphs, SDLC agents, and human-in-the-loop delivery." />
   <title>Atul Mishra · Staff Agentic Engineer</title>
 
-  <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://atulmishra1996.github.io/" />
   <meta property="og:title" content="Atul Mishra · Staff Agentic Engineer" />
@@ -14,17 +13,16 @@
   <meta property="og:image" content="https://atulmishra1996.github.io/assets/atul_photo.jpg" />
   <meta property="og:site_name" content="Atul Mishra" />
 
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Atul Mishra · Staff Agentic Engineer" />
   <meta name="twitter:description" content="Staff Agentic Engineer designing production agent systems, codebase knowledge graphs, and human-in-the-loop SDLC platforms." />
   <meta name="twitter:image" content="https://atulmishra1996.github.io/assets/atul_photo.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 
-  <!-- Structured data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -51,666 +49,398 @@
   </script>
 </head>
 <body>
-  <!-- Scroll progress bar -->
-  <div id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="bg-glow" aria-hidden="true"></div>
-
-  <header class="site-header" id="top">
-    <nav class="nav container">
-      <a class="logo" href="#top">AM</a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-brand" href="#top">Atul Mishra</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
       </button>
-      <ul class="nav-links">
+      <ul class="nav-links" id="nav-menu">
         <li><a href="#about">About</a></li>
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#writing">Writing</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section class="hero container">
-      <div class="hero-layout">
-        <div class="hero-photo-wrap">
-          <img
-            class="hero-photo"
-            src="assets/atul_photo.jpg"
-            alt="Atul Mishra"
-            width="168"
-            height="168"
-            loading="eager"
-            decoding="async"
-            onerror="this.style.display='none';this.nextElementSibling.removeAttribute('hidden')"
-          />
-          <div class="hero-photo-fallback" hidden aria-hidden="true">AM</div>
-        </div>
-        <div class="hero-content hero-animate">
-          <p class="hero-badge">
-            <span class="badge-dot"></span>
-            Staff Agentic Engineer &middot; Zinnia
+  <main id="main">
+    <section class="intro" id="top">
+      <div class="intro-row">
+        <img
+          class="intro-photo"
+          src="assets/atul_photo.jpg"
+          alt="Portrait of Atul Mishra"
+          width="96"
+          height="96"
+          loading="eager"
+          decoding="async"
+        />
+        <div>
+          <h1>Hey, I’m Atul.</h1>
+          <p class="intro-lead">
+            Staff Agentic Engineer at <strong>Zinnia</strong> — I design agent systems that teams can run in production.
           </p>
-          <h1 class="hero-title">
-            <span class="gradient-text">Atul Mishra</span>
-          </h1>
-          <p class="hero-subtitle">
-            I design agentic engineering systems that teams can run in production — a living knowledge graph of the codebase, agents that plan and implement change, and a person in the loop before anything ships.
-          </p>
-          <p class="hero-meta">
-            <span>Bengaluru, India</span>
-            <span class="dot">·</span>
-            <span>Insurtech platforms</span>
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">Selected work</a>
-            <a class="btn btn-resume" href="assets/Atul_Mishra_Resume.pdf" download="Atul_Mishra_Resume.pdf">Download résumé</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/atul-mishra-96b4a2a3/" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="btn btn-ghost" href="https://github.com/atulmishra1996" target="_blank" rel="noopener">GitHub</a>
-          </div>
         </div>
       </div>
-      <ul class="practice hero-animate hero-animate--delay">
-        <li>
-          <p class="practice-kicker">Practice</p>
-          <h2>Agentic SDLC</h2>
-          <p>Requirements become design, code, tests, and a reviewed pull request — not a demo that stops at a chat window.</p>
-        </li>
-        <li>
-          <p class="practice-kicker">Foundation</p>
-          <h2>Codebase knowledge graphs</h2>
-          <p>Tree-sitter indexing and Neo4j so agents answer from the system as it exists, with evidence attached.</p>
-        </li>
-        <li>
-          <p class="practice-kicker">Control</p>
-          <h2>Human-in-the-loop</h2>
-          <p>Governance, sandbox validation, and review gates so autonomy stays inside an engineering process.</p>
-        </li>
-        <li>
-          <p class="practice-kicker">Delivery</p>
-          <h2>Production platforms</h2>
-          <p>Independently deployable services on Kubernetes, from retrieval and planning through code execution.</p>
-        </li>
-      </ul>
+      <p class="intro-body">
+        A living knowledge graph of the codebase, agents that plan and implement change,
+        and a person in the loop before anything ships. Based in Bengaluru, working on
+        insurtech platforms.
+      </p>
+      <p class="intro-links">
+        <a href="assets/Atul_Mishra_Resume.pdf" download="Atul_Mishra_Resume.pdf">Résumé</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/atul-mishra-96b4a2a3/" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/atulmishra1996" target="_blank" rel="noopener">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:atulmishra1996@gmail.com">Email</a>
+      </p>
     </section>
 
-    <section id="about" class="section container reveal">
-      <div class="section-head">
-        <p class="eyebrow">About</p>
-        <h2>A staff practice in agentic systems</h2>
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">A brief timeline</h2>
+      <ul class="timeline">
+        <li>
+          <span class="timeline-years">2024–now</span>
+          <span class="timeline-text">Staff Agentic Engineer at Zinnia: MinionBot, Mosaic, Zenius, and production agent platforms on a codebase knowledge graph.</span>
+        </li>
+        <li>
+          <span class="timeline-years">2023–2024</span>
+          <span class="timeline-text">Engineering Lead at xalts — first backend hire on a no-code financial platform; grew the engineering org.</span>
+        </li>
+        <li>
+          <span class="timeline-years">2018–2023</span>
+          <span class="timeline-text">Platform and product engineering at Simpl, Jisr HR, Zynga, and Disney+ Hotstar.</span>
+        </li>
+        <li>
+          <span class="timeline-years">2014–2018</span>
+          <span class="timeline-text">B.Tech Computer Science, Lovely Professional University. ClearTax intern; competitive programming and campus projects.</span>
+        </li>
+      </ul>
+
+      <h2 class="section-subhead">What I work on</h2>
+      <ul class="focus-list">
+        <li>
+          <strong>Agentic SDLC</strong> —
+          Requirements become design, code, tests, and a reviewed pull request — not a demo that stops at a chat window.
+        </li>
+        <li>
+          <strong>Codebase knowledge graphs</strong> —
+          Tree-sitter indexing and Neo4j so agents answer from the system as it exists, with evidence attached.
+        </li>
+        <li>
+          <strong>Human-in-the-loop</strong> —
+          Governance, sandbox validation, and review gates so autonomy stays inside an engineering process.
+        </li>
+        <li>
+          <strong>Production platforms</strong> —
+          Independently deployable services on Kubernetes, from retrieval and planning through code execution.
+        </li>
+      </ul>
+
+      <p>
+        I’m a Staff Agentic Engineer at Zinnia in Bengaluru. I own the platform that lets
+        engineering work with agents: retrieval over a knowledge graph of the codebase,
+        planning, code generation, and QA, with review before a change reaches production.
+      </p>
+      <p>
+        The work is hands-on and architectural. I design the services, the graph, and the
+        workflow that connects them — then ship them. Before Zinnia I led platform engineering
+        for a no-code financial system at xalts, after earlier roles in fintech, HR, gaming, and streaming.
+      </p>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+      <p class="section-lead">From intern to Staff Agentic Engineer. Open a role for the details.</p>
+
+      <div class="roles">
+        <article class="role" data-expanded="false">
+          <button class="role-toggle" type="button" aria-expanded="false">
+            <span class="role-when">Sep 2024 — Present</span>
+            <span class="role-title">Staff Agentic Engineer · Zinnia</span>
+            <span class="role-hint" aria-hidden="true">+</span>
+          </button>
+          <div class="role-body" hidden>
+            <p class="role-meta">Bengaluru · On-site · Skip-promoted to Staff · 2026</p>
+            <ul>
+              <li><strong>Skip-promoted</strong> from Senior Software Engineer I to <strong>Staff Agentic Engineer</strong>.</li>
+              <li>Solo-built <strong>MinionBot</strong> — an agentic SDLC platform on a knowledge graph of the Zinnia codebase. It powers chat (<strong>Mosaic</strong>), the QA suite (<strong>Zenius</strong>), and code generation, with a human review before production.</li>
+              <li>Designed the service boundary: Tree-sitter indexing, Neo4j knowledge graphs, a shared planning pipeline, and LLM-backed code execution on Kubernetes with Azure AD.</li>
+              <li>Co-authored <strong>Mosaic AI</strong> — an architecture copilot that makes Zinnia’s distributed platform queryable and evidence-backed. <a href="https://www.linkedin.com/pulse/introducing-mosaic-ai-future-software-architecture-lasya-ippagunta-i8xof/" target="_blank" rel="noopener">Read on LinkedIn →</a></li>
+              <li>Built the enterprise migration platform that moves policy data from MSSQL to MongoDB with fault-tolerant, horizontally scaled workers.</li>
+              <li>Shipped a RAG operational assistant over the internal document corpus, using MMR, ColBERT, and multi-query retrieval.</li>
+            </ul>
+            <p class="tags">Java · Kubernetes · Neo4j · LLM · RAG · Azure AD</p>
+          </div>
+        </article>
+
+        <article class="role" data-expanded="false">
+          <button class="role-toggle" type="button" aria-expanded="false">
+            <span class="role-when">Aug 2023 — Aug 2024</span>
+            <span class="role-title">Engineering Lead · xalts</span>
+            <span class="role-hint" aria-hidden="true">+</span>
+          </button>
+          <div class="role-body" hidden>
+            <p class="role-meta">Bangalore · First backend hire → engineering lead</p>
+            <ul>
+              <li>Joined as first backend engineer; grew to lead backend, frontend, DevOps, and QA for the CDA no-code platform.</li>
+              <li>Designed distributed systems: webhook triggers, schedulers, token managers, and indexers from scratch.</li>
+              <li>Grew the engineering org and owned hiring across backend, frontend, DevOps, and QA.</li>
+              <li>Cut latency on critical CDA execution paths and built deployment pipelines on AWS and GCP.</li>
+            </ul>
+            <p class="tags">TypeScript · Fastify · Java · Spring · AWS · GCP · RabbitMQ</p>
+          </div>
+        </article>
+
+        <article class="role" data-expanded="false">
+          <button class="role-toggle" type="button" aria-expanded="false">
+            <span class="role-when">Jul 2022 — Apr 2023</span>
+            <span class="role-title">Senior Software Engineer · Simpl</span>
+            <span class="role-hint" aria-hidden="true">+</span>
+          </button>
+          <div class="role-body" hidden>
+            <ul>
+              <li>Shipped Banner Service end-to-end in Java/Spring Boot.</li>
+              <li>Integrated WordPress e-commerce with Simpl Checkout via Python/FastAPI.</li>
+              <li>Reduced consumer lag in event and message management (Kafka).</li>
+            </ul>
+            <p class="tags">Java · Spring · Python · FastAPI · Kafka</p>
+          </div>
+        </article>
+
+        <article class="role" data-expanded="false">
+          <button class="role-toggle" type="button" aria-expanded="false">
+            <span class="role-when">Aug 2021 — Jul 2022</span>
+            <span class="role-title">Senior Software Developer · Jisr HR</span>
+            <span class="role-hint" aria-hidden="true">+</span>
+          </button>
+          <div class="role-body" hidden>
+            <ul>
+              <li>Built Performance Management service from scratch for goals and employee tracking.</li>
+              <li>Collaborated with Payroll team on system efficiency; optimized HR Attendance APIs.</li>
+            </ul>
+            <p class="tags">Ruby on Rails · Java · Kafka · AWS</p>
+          </div>
+        </article>
+
+        <article class="role" data-expanded="false">
+          <button class="role-toggle" type="button" aria-expanded="false">
+            <span class="role-when">Sep 2019 — Aug 2021</span>
+            <span class="role-title">Software Development Engineer · Zynga</span>
+            <span class="role-hint" aria-hidden="true">+</span>
+          </button>
+          <div class="role-body" hidden>
+            <ul>
+              <li>Developed Tropical Escape features; optimized orderboard crafting.</li>
+              <li>Shipped Collection Event mini-game — measurably improved player engagement.</li>
+            </ul>
+            <p class="tags">C# · .NET · Unity · Python</p>
+          </div>
+        </article>
+
+        <article class="role" data-expanded="false">
+          <button class="role-toggle" type="button" aria-expanded="false">
+            <span class="role-when">Jul 2018 — Aug 2019</span>
+            <span class="role-title">Software Development Engineer · Disney+ Hotstar</span>
+            <span class="role-hint" aria-hidden="true">+</span>
+          </button>
+          <div class="role-body" hidden>
+            <ul>
+              <li>iOS social pod: integrated AsyncDisplayKit, replacing Auto Layout across UI.</li>
+              <li>Built leaderboard, scorecard, and voting/polling for IPL &amp; Bigg Boss at scale.</li>
+            </ul>
+            <p class="tags">Swift · Objective-C · RxSwift · AWS</p>
+          </div>
+        </article>
+
+        <article class="role" data-expanded="false">
+          <button class="role-toggle" type="button" aria-expanded="false">
+            <span class="role-when">Aug 2017 — Jun 2018</span>
+            <span class="role-title">Software Engineer Intern · ClearTax</span>
+            <span class="role-hint" aria-hidden="true">+</span>
+          </button>
+          <div class="role-body" hidden>
+            <ul>
+              <li>Built Autopivot (Ruby on Rails) integrated with Pivotal Tracker for sprint tracking.</li>
+              <li>Python scraper monitoring government websites with change notifications.</li>
+            </ul>
+            <p class="tags">Ruby on Rails · Python</p>
+          </div>
+        </article>
       </div>
-      <div class="about-grid">
-        <p class="lead">
-          I'm a Staff Agentic Engineer at Zinnia in Bengaluru. I own the platform that lets
-          engineering work with agents: retrieval over a knowledge graph of the codebase,
-          planning, code generation, and QA, with review before a change reaches production.
-        </p>
-        <p>
-          The work is hands-on and architectural. I design the services, the graph, and the
-          workflow that connects them — then ship them. Before Zinnia I led platform engineering
-          for a no-code financial system at xalts, after earlier roles in fintech, HR, gaming, and streaming.
-        </p>
-        <ul class="about-highlights">
-          <li>
-            <span class="highlight-icon highlight-icon--zinnia">Z</span>
-            <div><strong>Staff Agentic Engineer at Zinnia</strong> — MinionBot, the SDLC platform behind Mosaic, Zenius, and code generation</div>
-          </li>
-          <li>
-            <span class="highlight-icon highlight-icon--xalts">X</span>
-            <div><strong>Engineering Lead at xalts</strong> — first backend engineer on a no-code financial platform</div>
-          </li>
-          <li>
-            <span class="highlight-icon highlight-icon--exp">→</span>
-            <div>Platform engineering at <strong>Simpl, Jisr, Zynga, and Disney+ Hotstar</strong></div>
-          </li>
-          <li>
-            <span class="highlight-icon highlight-icon--edu">CS</span>
-            <div>B.Tech Computer Science, <strong>Lovely Professional University</strong></div>
-          </li>
+
+      <div class="aside-block">
+        <h3>Also along the way</h3>
+        <ul class="plain-list">
+          <li><strong>B.Tech · Computer Science</strong> — Lovely Professional University (2014–2018). President, CYPHER coding club.</li>
+          <li><strong>Google Code Jam 2017</strong> — Qualification Round · Codechef SnackDown Pre-Elimination (2016 &amp; 2017). 1st place — Code Samurai &amp; Code Manthon, LPU.</li>
         </ul>
       </div>
     </section>
 
-    <section id="journey" class="section section-alt">
-      <div class="container reveal">
-        <div class="section-head">
-          <p class="eyebrow">Career Journey</p>
-          <h2>Roles, in order</h2>
-          <p class="lead">From intern to Staff Agentic Engineer. Open a role for the work behind it.</p>
-        </div>
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <h2 id="work-heading">Work</h2>
+      <p class="section-lead">Selected platforms and side projects.</p>
 
-        <div class="journey">
-          <div class="journey-track-labels" aria-hidden="true">
-            <span class="journey-track-label journey-track-label--career">Roles</span>
-            <span class="journey-track-label journey-track-label--side">Side builds</span>
-          </div>
-
-          <div class="journey-spine" aria-hidden="true"></div>
-
-          <!-- 2026 -->
-          <div class="journey-row" data-year="2026">
-            <div class="journey-year">2026</div>
-            <div class="journey-career">
-              <article class="journey-card journey-card--active" data-expanded="false">
-                <button class="journey-card-toggle" type="button" aria-expanded="false">
-                  <span class="journey-toggle-hint" aria-hidden="true">Details</span>
-                  <div class="journey-card-head">
-                    <div class="journey-card-logo" aria-hidden="true">Z</div>
-                    <div class="journey-card-summary">
-                      <h3>Staff Agentic Engineer</h3>
-                      <p class="company">Zinnia</p>
-                      <span class="promo-chip">Skip-promoted to Staff · 2026</span>
-                      <p class="journey-card-teaser">Solo-built MinionBot, an agentic SDLC platform on a codebase knowledge graph</p>
-                    </div>
-                    <span class="timeline-date timeline-date--active">Sep 2024 — Present</span>
-                  </div>
-                </button>
-                <div class="journey-card-body" hidden>
-                  <p class="timeline-location">Bengaluru · On-site</p>
-                  <ul>
-                    <li><strong>Skip-promoted</strong> from Senior Software Engineer I to <strong>Staff Agentic Engineer</strong>.</li>
-                    <li>Solo-built <strong>MinionBot</strong> — an agentic SDLC platform on a knowledge graph of the Zinnia codebase. It powers chat (<strong>Mosaic</strong>), the QA suite (<strong>Zenius</strong>), and code generation, with a human review before production.</li>
-                    <li>Designed the service boundary: Tree-sitter indexing, Neo4j knowledge graphs, a shared planning pipeline, and LLM-backed code execution on Kubernetes with Azure AD.</li>
-                    <li>Co-authored <strong>Mosaic AI</strong> — an architecture copilot that makes Zinnia's distributed platform queryable and evidence-backed. <a class="project-link" href="https://www.linkedin.com/pulse/introducing-mosaic-ai-future-software-architecture-lasya-ippagunta-i8xof/" target="_blank" rel="noopener">Read on LinkedIn →</a></li>
-                    <li>Built the enterprise migration platform that moves policy data from MSSQL to MongoDB with fault-tolerant, horizontally scaled workers.</li>
-                    <li>Shipped a RAG operational assistant over the internal document corpus, using MMR, ColBERT, and multi-query retrieval.</li>
-                  </ul>
-                  <div class="tags">
-                    <span>Java</span><span>Kubernetes</span><span>Neo4j</span><span>LLM</span><span>RAG</span><span>Azure AD</span>
-                  </div>
-                </div>
-              </article>
-            </div>
-            <div class="journey-side">
-              <article class="journey-side-card journey-side-card--writing">
-                <div class="journey-side-icon">✍️</div>
-                <div>
-                  <h3>Mosaic AI — Architecture Intelligence</h3>
-                  <p class="journey-side-meta">Co-authored · LinkedIn Pulse · Jun 2026</p>
-                  <p>An intelligent copilot that makes complex distributed platforms queryable and evidence-backed. Co-authored with Lasya Ippagunta &amp; Pawan Choudhary.</p>
-                  <a class="project-link" href="https://www.linkedin.com/pulse/introducing-mosaic-ai-future-software-architecture-lasya-ippagunta-i8xof/" target="_blank" rel="noopener">Read on LinkedIn →</a>
-                </div>
-              </article>
-              <article class="journey-side-card">
-                <div class="journey-side-icon">𝕏</div>
-                <div>
-                  <h3>X Tweet Helper</h3>
-                  <p class="journey-side-meta">Open source · Next.js</p>
-                  <p>Self-hosted X growth workspace with AI tweet/thread studio and analytics.</p>
-                  <a class="project-link" href="https://github.com/atulmishra1996/x-tweet-helper" target="_blank" rel="noopener">GitHub →</a>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <!-- 2024 - started at Zinnia (continued above) -->
-          <div class="journey-row" data-year="2024">
-            <div class="journey-year">2024</div>
-            <div class="journey-career journey-career--continued">
-              <div class="journey-continued-label">↑ Joined Zinnia · Sep 2024</div>
-            </div>
-            <div class="journey-side">
-              <article class="journey-side-card">
-                <div class="journey-side-icon">🏠</div>
-                <div>
-                  <h3>Personal Life Dashboard</h3>
-                  <p class="journey-side-meta">Side project</p>
-                  <p>Productivity dashboard for life metrics and goals.</p>
-                  <a class="project-link" href="https://github.com/atulmishra1996/personal-life-dashboard" target="_blank" rel="noopener">GitHub →</a>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <!-- 2023 -->
-          <div class="journey-row" data-year="2023">
-            <div class="journey-year">2023</div>
-            <div class="journey-career">
-              <article class="journey-card" data-expanded="false">
-                <button class="journey-card-toggle" type="button" aria-expanded="false">
-                  <span class="journey-toggle-hint" aria-hidden="true">Details</span>
-                  <div class="journey-card-head">
-                    <div class="journey-card-logo" aria-hidden="true">X</div>
-                    <div class="journey-card-summary">
-                      <h3>Engineering Lead</h3>
-                      <p class="company">xalts</p>
-                      <p class="journey-card-teaser">First backend hire → engineering lead for a no-code financial platform</p>
-                    </div>
-                    <span class="timeline-date">Aug 2023 — Aug 2024</span>
-                  </div>
-                </button>
-                <div class="journey-card-body" hidden>
-                  <p class="timeline-location">Bangalore</p>
-                  <ul>
-                    <li>Joined as first backend engineer; grew to lead backend, frontend, DevOps, and QA for the CDA no-code platform.</li>
-                    <li>Designed distributed systems: webhook triggers, schedulers, token managers, and indexers from scratch.</li>
-                    <li>Grew the engineering org and owned hiring across backend, frontend, DevOps, and QA.</li>
-                    <li>Cut latency on critical CDA execution paths and built deployment pipelines on AWS and GCP.</li>
-                  </ul>
-                  <div class="tags">
-                    <span>TypeScript</span><span>Fastify</span><span>Java</span><span>Spring</span><span>AWS</span><span>GCP</span><span>RabbitMQ</span>
-                  </div>
-                </div>
-              </article>
-            </div>
-            <div class="journey-side"></div>
-          </div>
-
-          <!-- 2022 -->
-          <div class="journey-row" data-year="2022">
-            <div class="journey-year">2022</div>
-            <div class="journey-career">
-              <article class="journey-card" data-expanded="false">
-                <button class="journey-card-toggle" type="button" aria-expanded="false">
-                  <span class="journey-toggle-hint" aria-hidden="true">Details</span>
-                  <div class="journey-card-head">
-                    <div class="journey-card-logo" aria-hidden="true">S</div>
-                    <div class="journey-card-summary">
-                      <h3>Senior Software Engineer</h3>
-                      <p class="company">Simpl</p>
-                      <p class="journey-card-teaser">Banner Service, WordPress checkout integration, Kafka optimization</p>
-                    </div>
-                    <span class="timeline-date">Jul 2022 — Apr 2023</span>
-                  </div>
-                </button>
-                <div class="journey-card-body" hidden>
-                  <ul>
-                    <li>Shipped Banner Service end-to-end in Java/Spring Boot.</li>
-                    <li>Integrated WordPress e-commerce with Simpl Checkout via Python/FastAPI.</li>
-                    <li>Reduced consumer lag in event and message management (Kafka).</li>
-                  </ul>
-                  <div class="tags"><span>Java</span><span>Spring</span><span>Python</span><span>FastAPI</span><span>Kafka</span></div>
-                </div>
-              </article>
-            </div>
-            <div class="journey-side"></div>
-          </div>
-
-          <!-- 2021 -->
-          <div class="journey-row" data-year="2021">
-            <div class="journey-year">2021</div>
-            <div class="journey-career">
-              <article class="journey-card" data-expanded="false">
-                <button class="journey-card-toggle" type="button" aria-expanded="false">
-                  <span class="journey-toggle-hint" aria-hidden="true">Details</span>
-                  <div class="journey-card-head">
-                    <div class="journey-card-logo" aria-hidden="true">J</div>
-                    <div class="journey-card-summary">
-                      <h3>Senior Software Developer</h3>
-                      <p class="company">Jisr HR</p>
-                      <p class="journey-card-teaser">Built Performance Management service from scratch</p>
-                    </div>
-                    <span class="timeline-date">Aug 2021 — Jul 2022</span>
-                  </div>
-                </button>
-                <div class="journey-card-body" hidden>
-                  <ul>
-                    <li>Built Performance Management service from scratch for goals and employee tracking.</li>
-                    <li>Collaborated with Payroll team on system efficiency; optimized HR Attendance APIs.</li>
-                  </ul>
-                  <div class="tags"><span>Ruby on Rails</span><span>Java</span><span>Kafka</span><span>AWS</span></div>
-                </div>
-              </article>
-            </div>
-            <div class="journey-side"></div>
-          </div>
-
-          <!-- 2019 -->
-          <div class="journey-row" data-year="2019">
-            <div class="journey-year">2019</div>
-            <div class="journey-career">
-              <article class="journey-card" data-expanded="false">
-                <button class="journey-card-toggle" type="button" aria-expanded="false">
-                  <span class="journey-toggle-hint" aria-hidden="true">Details</span>
-                  <div class="journey-card-head">
-                    <div class="journey-card-logo" aria-hidden="true">Z</div>
-                    <div class="journey-card-summary">
-                      <h3>Software Development Engineer</h3>
-                      <p class="company">Zynga</p>
-                      <p class="journey-card-teaser">Tropical Escape features &amp; Collection Event mini-game</p>
-                    </div>
-                    <span class="timeline-date">Sep 2019 — Aug 2021</span>
-                  </div>
-                </button>
-                <div class="journey-card-body" hidden>
-                  <ul>
-                    <li>Developed Tropical Escape features; optimized orderboard crafting.</li>
-                    <li>Shipped Collection Event mini-game — measurably improved player engagement.</li>
-                  </ul>
-                  <div class="tags"><span>C#</span><span>.NET</span><span>Unity</span><span>Python</span></div>
-                </div>
-              </article>
-            </div>
-            <div class="journey-side"></div>
-          </div>
-
-          <!-- 2018 -->
-          <div class="journey-row" data-year="2018">
-            <div class="journey-year">2018</div>
-            <div class="journey-career">
-              <article class="journey-card" data-expanded="false">
-                <button class="journey-card-toggle" type="button" aria-expanded="false">
-                  <span class="journey-toggle-hint" aria-hidden="true">Details</span>
-                  <div class="journey-card-head">
-                    <div class="journey-card-logo journey-card-logo--hotstar" aria-hidden="true">H</div>
-                    <div class="journey-card-summary">
-                      <h3>Software Development Engineer</h3>
-                      <p class="company">Disney+ Hotstar</p>
-                      <p class="journey-card-teaser">IPL &amp; Bigg Boss live features at scale on iOS</p>
-                    </div>
-                    <span class="timeline-date">Jul 2018 — Aug 2019</span>
-                  </div>
-                </button>
-                <div class="journey-card-body" hidden>
-                  <ul>
-                    <li>iOS social pod: integrated AsyncDisplayKit, replacing Auto Layout across UI.</li>
-                    <li>Built leaderboard, scorecard, and voting/polling for IPL &amp; Bigg Boss at scale.</li>
-                  </ul>
-                  <div class="tags"><span>Swift</span><span>Objective-C</span><span>RxSwift</span><span>AWS</span></div>
-                </div>
-              </article>
-              <article class="journey-milestone">
-                <span class="journey-milestone-icon" aria-hidden="true">🎓</span>
-                <div>
-                  <h3>B.Tech · Computer Science</h3>
-                  <p>Lovely Professional University</p>
-                  <p class="muted">President, CYPHER coding club · cricket, chess, competitive programming</p>
-                </div>
-              </article>
-            </div>
-            <div class="journey-side"></div>
-          </div>
-
-          <!-- 2017 -->
-          <div class="journey-row" data-year="2017">
-            <div class="journey-year">2017</div>
-            <div class="journey-career">
-              <article class="journey-card" data-expanded="false">
-                <button class="journey-card-toggle" type="button" aria-expanded="false">
-                  <span class="journey-toggle-hint" aria-hidden="true">Details</span>
-                  <div class="journey-card-head">
-                    <div class="journey-card-logo" aria-hidden="true">C</div>
-                    <div class="journey-card-summary">
-                      <h3>Software Engineer Intern</h3>
-                      <p class="company">ClearTax</p>
-                      <p class="journey-card-teaser">Autopivot sprint tracker &amp; government website monitor</p>
-                    </div>
-                    <span class="timeline-date">Aug 2017 — Jun 2018</span>
-                  </div>
-                </button>
-                <div class="journey-card-body" hidden>
-                  <ul>
-                    <li>Built Autopivot (Ruby on Rails) integrated with Pivotal Tracker for sprint tracking.</li>
-                    <li>Python scraper monitoring government websites with change notifications.</li>
-                  </ul>
-                  <div class="tags"><span>Ruby on Rails</span><span>Python</span></div>
-                </div>
-              </article>
-              <article class="journey-milestone">
-                <span class="journey-milestone-icon" aria-hidden="true">🏆</span>
-                <div>
-                  <h3>Google Code Jam 2017</h3>
-                  <p>Qualification Round · Codechef SnackDown Pre-Elimination (2016 &amp; 2017)</p>
-                  <p class="muted">1st place — Code Samurai &amp; Code Manthon, LPU</p>
-                </div>
-              </article>
-            </div>
-            <div class="journey-side">
-              <article class="journey-side-card">
-                <div class="journey-side-icon">📈</div>
-                <div>
-                  <h3>CodeChef Scraper</h3>
-                  <p class="journey-side-meta">Python · Open source</p>
-                  <p>Contest rankings, ratings, and problem history for CP profiles.</p>
-                  <a class="project-link" href="https://github.com/Killcode1996/CodechefScrapper" target="_blank" rel="noopener">GitHub →</a>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <!-- 2016 -->
-          <div class="journey-row" data-year="2016">
-            <div class="journey-year">2016</div>
-            <div class="journey-career"></div>
-            <div class="journey-side">
-              <article class="journey-side-card">
-                <div class="journey-side-icon">📱</div>
-                <div>
-                  <h3>Budgie</h3>
-                  <p class="journey-side-meta">Android · Campus marketplace</p>
-                  <p>Buy/sell second-hand products on campus with reviews and messaging.</p>
-                  <a class="project-link" href="https://github.com/Killcode1996/Budgie" target="_blank" rel="noopener">GitHub →</a>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <!-- 2014 start -->
-          <div class="journey-row journey-row--start" data-year="2014">
-            <div class="journey-year">2014</div>
-            <div class="journey-career">
-              <article class="journey-milestone journey-milestone--start">
-                <span class="journey-milestone-icon" aria-hidden="true">→</span>
-                <div>
-                  <h3>Started at LPU</h3>
-                  <p>B.Tech Computer Science · 2014 — 2018</p>
-                </div>
-              </article>
-            </div>
-            <div class="journey-side"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section container reveal">
-      <div class="section-head">
-        <p class="eyebrow">Projects</p>
-        <h2>Work</h2>
-      </div>
-      <div class="project-grid">
-        <article class="project-card featured project-card--flagship" data-tags="llm,neo4j,tree-sitter,kubernetes,k8s,ai">
-          <p class="project-kicker">Flagship · Zinnia</p>
+      <div class="work-list">
+        <article class="work-item work-item--featured">
+          <p class="work-meta">Flagship · Zinnia · 2024 — Present</p>
           <h3>MinionBot</h3>
-          <p class="project-meta">Agentic SDLC platform · 2024 — Present</p>
-          <p>A platform I designed and built alone. A knowledge graph of the Zinnia codebase sits underneath chat (<strong>Mosaic</strong>), the QA suite (<strong>Zenius</strong>), and code generation. Work starts in Jira or Confluence and ends as a pull request a person has reviewed.</p>
-          <div class="arch-flow" aria-label="MinionBot architecture flow">
-            <div class="arch-flow-step">
-              <span class="arch-flow-label">Jira / Confluence</span>
-            </div>
-            <span class="arch-flow-arrow" aria-hidden="true">→</span>
-            <div class="arch-flow-step arch-flow-step--core">
-              <span class="arch-flow-label">Knowledge Graph</span>
-              <span class="arch-flow-sub">Neo4j · Tree-sitter</span>
-            </div>
-            <span class="arch-flow-arrow" aria-hidden="true">→</span>
-            <div class="arch-flow-branch">
-              <span class="arch-flow-label">Mosaic</span>
-              <span class="arch-flow-label">Zenius</span>
-              <span class="arch-flow-label">Codegen</span>
-            </div>
-            <span class="arch-flow-arrow" aria-hidden="true">→</span>
-            <div class="arch-flow-step">
-              <span class="arch-flow-label">GitHub PRs</span>
-            </div>
-          </div>
-          <p class="project-impact">In daily use across engineering. The graph and the services around it run on Kubernetes and back Mosaic, Zenius, and code generation.</p>
-          <div class="tags">
-            <span>LLM Orchestration</span><span>Neo4j</span><span>Knowledge Graph</span><span>Tree-sitter</span><span>K8s</span>
-          </div>
+          <p>
+            An agentic SDLC platform I designed and built alone. A knowledge graph of the Zinnia
+            codebase sits underneath chat (<strong>Mosaic</strong>), the QA suite (<strong>Zenius</strong>),
+            and code generation. Work starts in Jira or Confluence and ends as a pull request a person has reviewed.
+          </p>
+          <p class="work-flow">
+            Jira / Confluence → Knowledge Graph (Neo4j · Tree-sitter) → Mosaic / Zenius / Codegen → GitHub PRs
+          </p>
+          <p>
+            In daily use across engineering. The graph and the services around it run on Kubernetes
+            and back Mosaic, Zenius, and code generation.
+          </p>
         </article>
 
-        <article class="project-card featured" data-tags="java,mongodb,mssql,data">
-          <p class="project-kicker">Zinnia</p>
+        <article class="work-item">
+          <p class="work-meta">Zinnia · Data platform · 2024</p>
           <h3>Enterprise migration platform</h3>
-          <p class="project-meta">Data platform · 2024</p>
-          <p>The service Zinnia uses to move policy data from MSSQL to MongoDB. Multi-threaded, fault-tolerant, and able to scale out. It became the standard path for large data transitions.</p>
-          <div class="tags">
-            <span>Java</span><span>MongoDB</span><span>MSSQL</span>
-          </div>
+          <p>
+            The service Zinnia uses to move policy data from MSSQL to MongoDB. Multi-threaded,
+            fault-tolerant, and able to scale out — the standard path for large data transitions.
+          </p>
         </article>
 
-        <article class="project-card" data-tags="rag,llm,vector,ai">
-          <p class="project-kicker">Zinnia</p>
+        <article class="work-item">
+          <p class="work-meta">Zinnia · Retrieval · 2024</p>
           <h3>Operational assistant</h3>
-          <p class="project-meta">Retrieval · 2024</p>
-          <p>An internal assistant over the operations document corpus. MMR, ColBERT, and multi-query retrieval so support answers come from the source material.</p>
-          <div class="tags">
-            <span>RAG</span><span>LLM</span><span>Vector Search</span>
-          </div>
+          <p>
+            An internal assistant over the operations document corpus. MMR, ColBERT, and multi-query
+            retrieval so support answers come from the source material.
+          </p>
         </article>
 
-        <article class="project-card" data-tags="typescript,fastify,aws,gcp,microservices">
-          <p class="project-kicker">xalts</p>
+        <article class="work-item">
+          <p class="work-meta">xalts · Distributed systems · 2023 — 2024</p>
           <h3>No-code platform</h3>
-          <p class="project-meta">xalts · Distributed Systems · 2023 — 2024</p>
-          <p>Production-grade no-code infrastructure for financial institutions: webhook triggers, schedulers, token managers, and indexers with AWS/GCP deployment pipelines.</p>
-          <div class="tags">
-            <span>TypeScript</span><span>Fastify</span><span>Microservices</span>
-          </div>
+          <p>
+            Production-grade no-code infrastructure for financial institutions: webhook triggers,
+            schedulers, token managers, and indexers with AWS/GCP deployment pipelines.
+          </p>
         </article>
 
-        <article class="project-card" data-tags="next.js,typescript,postgres,ai">
-          <p class="project-kicker">Open source</p>
+        <article class="work-item">
+          <p class="work-meta">Open source · Next.js · 2026</p>
           <h3>X Tweet Helper</h3>
-          <p class="project-meta">Open source · Next.js · 2026</p>
-          <p>Self-hosted X growth workspace — AI tweet/thread/blog studio, analytics dashboard, scheduling, and a free Open-in-X posting workflow when API credits aren't available.</p>
-          <div class="tags">
-            <span>Next.js</span><span>TypeScript</span><span>Postgres</span><span>AI SDK</span>
-          </div>
-          <a class="project-link" href="https://github.com/atulmishra1996/x-tweet-helper" target="_blank" rel="noopener">View on GitHub →</a>
+          <p>
+            Self-hosted X growth workspace — AI tweet/thread/blog studio, analytics dashboard,
+            scheduling, and a free Open-in-X posting workflow when API credits aren’t available.
+          </p>
+          <p><a href="https://github.com/atulmishra1996/x-tweet-helper" target="_blank" rel="noopener">GitHub →</a></p>
         </article>
 
-        <article class="project-card">
-          <p class="project-kicker">Side project</p>
+        <article class="work-item">
+          <p class="work-meta">Side project</p>
           <h3>Personal Life Dashboard</h3>
-          <p class="project-meta">Side project</p>
           <p>Personal productivity dashboard for tracking life metrics and goals.</p>
-          <a class="project-link" href="https://github.com/atulmishra1996/personal-life-dashboard" target="_blank" rel="noopener">View on GitHub →</a>
+          <p><a href="https://github.com/atulmishra1996/personal-life-dashboard" target="_blank" rel="noopener">GitHub →</a></p>
         </article>
 
-        <article class="project-card">
-          <p class="project-kicker">Open source</p>
+        <article class="work-item">
+          <p class="work-meta">Open source · Python</p>
           <h3>CodeChef Scraper</h3>
-          <p class="project-meta">Python · Open source</p>
-          <p>Fetches contest rankings, ratings, problems solved, and contest history for competitive programming profiles.</p>
-          <a class="project-link" href="https://github.com/Killcode1996/CodechefScrapper" target="_blank" rel="noopener">View on GitHub →</a>
+          <p>
+            Fetches contest rankings, ratings, problems solved, and contest history for competitive
+            programming profiles.
+          </p>
+          <p><a href="https://github.com/Killcode1996/CodechefScrapper" target="_blank" rel="noopener">GitHub →</a></p>
         </article>
 
-        <article class="project-card">
-          <p class="project-kicker">Campus</p>
+        <article class="work-item">
+          <p class="work-meta">Campus · Android</p>
           <h3>Budgie</h3>
-          <p class="project-meta">Android · Campus marketplace</p>
           <p>Buy/sell second-hand products on campus with seller reviews and in-app messaging.</p>
-          <a class="project-link" href="https://github.com/Killcode1996/Budgie" target="_blank" rel="noopener">View on GitHub →</a>
+          <p><a href="https://github.com/Killcode1996/Budgie" target="_blank" rel="noopener">GitHub →</a></p>
         </article>
       </div>
     </section>
 
-    <!-- Writing highlight -->
-    <section id="writing" class="section container reveal">
-      <div class="section-head">
-        <p class="eyebrow">Writing</p>
-        <h2>On architecture intelligence</h2>
-      </div>
-      <article class="writing-card">
-        <div class="writing-body">
-          <h3>Introducing Mosaic AI: The Future of Software Architecture Intelligence</h3>
-          <p class="writing-meta">Co-authored · LinkedIn Pulse · Jun 2026</p>
-          <p>How a knowledge graph turns a distributed platform into something an engineer can query, with the evidence attached. Neo4j GraphRAG, Tree-sitter indexing, and multi-stage retrieval.</p>
-          <a class="project-link" href="https://www.linkedin.com/pulse/introducing-mosaic-ai-future-software-architecture-lasya-ippagunta-i8xof/" target="_blank" rel="noopener">Read the full article on LinkedIn →</a>
-        </div>
+    <section class="section" id="writing" aria-labelledby="writing-heading">
+      <h2 id="writing-heading">Writing</h2>
+      <article class="writing-item">
+        <p class="work-meta">Co-authored · LinkedIn Pulse · Jun 2026</p>
+        <h3>
+          <a href="https://www.linkedin.com/pulse/introducing-mosaic-ai-future-software-architecture-lasya-ippagunta-i8xof/" target="_blank" rel="noopener">
+            Introducing Mosaic AI: The Future of Software Architecture Intelligence
+          </a>
+        </h3>
+        <p>
+          How a knowledge graph turns a distributed platform into something an engineer can query,
+          with the evidence attached. Neo4j GraphRAG, Tree-sitter indexing, and multi-stage retrieval.
+          Co-authored with Lasya Ippagunta &amp; Pawan Choudhary.
+        </p>
       </article>
     </section>
 
-    <section id="skills" class="section section-alt">
-      <div class="container reveal">
-        <div class="section-head">
-          <p class="eyebrow">Skills</p>
-          <h2>Toolkit</h2>
+    <section class="section" id="toolkit" aria-labelledby="toolkit-heading">
+      <h2 id="toolkit-heading">Toolkit</h2>
+      <dl class="toolkit">
+        <div>
+          <dt>Languages</dt>
+          <dd>Java, TypeScript, Python, Ruby, C++, C#, Swift</dd>
         </div>
-        <div class="skills-grid">
-          <div class="skill-group skill-group--lang">
-            <h3>Languages</h3>
-            <div class="skill-pills">
-              <span>Java</span><span>TypeScript</span><span>Python</span><span>Ruby</span><span>C++</span><span>C#</span><span>Swift</span>
-            </div>
-          </div>
-          <div class="skill-group skill-group--backend">
-            <h3>Backend &amp; frameworks</h3>
-            <div class="skill-pills">
-              <span>Spring Boot</span><span>FastAPI</span><span>Fastify</span><span>Rails</span><span>Node.js</span><span>Next.js</span><span>GraphQL</span><span>REST</span>
-            </div>
-          </div>
-          <div class="skill-group skill-group--data">
-            <h3>Data &amp; messaging</h3>
-            <div class="skill-pills">
-              <span>PostgreSQL</span><span>MongoDB</span><span>DynamoDB</span><span>Neo4j</span><span>Kafka</span><span>RabbitMQ</span><span>Redis</span>
-            </div>
-          </div>
-          <div class="skill-group skill-group--cloud">
-            <h3>Cloud &amp; delivery</h3>
-            <div class="skill-pills">
-              <span>AWS</span><span>GCP</span><span>Azure</span><span>Kubernetes</span><span>CI/CD</span><span>Docker</span><span>Terraform</span>
-            </div>
-          </div>
-          <div class="skill-group skill-group--ai">
-            <h3>Agentic systems</h3>
-            <div class="skill-pills">
-              <span>Agentic SDLC</span><span>LLM Orchestration</span><span>Knowledge Graphs</span><span>RAG</span><span>Multi-agent Systems</span><span>Human-in-the-loop</span>
-            </div>
-          </div>
-          <div class="skill-group skill-group--lead">
-            <h3>Staff practice</h3>
-            <div class="skill-pills">
-              <span>Platform ownership</span><span>Architecture</span><span>Hiring</span><span>Cross-functional delivery</span>
-            </div>
-          </div>
+        <div>
+          <dt>Backend &amp; frameworks</dt>
+          <dd>Spring Boot, FastAPI, Fastify, Rails, Node.js, Next.js, GraphQL, REST</dd>
         </div>
-      </div>
+        <div>
+          <dt>Data &amp; messaging</dt>
+          <dd>PostgreSQL, MongoDB, DynamoDB, Neo4j, Kafka, RabbitMQ, Redis</dd>
+        </div>
+        <div>
+          <dt>Cloud &amp; delivery</dt>
+          <dd>AWS, GCP, Azure, Kubernetes, CI/CD, Docker, Terraform</dd>
+        </div>
+        <div>
+          <dt>Agentic systems</dt>
+          <dd>Agentic SDLC, LLM orchestration, knowledge graphs, RAG, multi-agent systems, human-in-the-loop</dd>
+        </div>
+        <div>
+          <dt>Staff practice</dt>
+          <dd>Platform ownership, architecture, hiring, cross-functional delivery</dd>
+        </div>
+      </dl>
     </section>
 
-    <section id="contact" class="section section-contact">
-      <div class="container reveal">
-        <div class="contact-card">
-          <div class="section-head">
-            <p class="eyebrow">Contact</p>
-            <h2>Let's connect</h2>
-            <p class="lead">Open to conversations on agentic engineering, platform design, and how teams put agents into a real delivery process.</p>
-          </div>
-          <div class="contact-meta-row">
-            <span class="contact-meta-item">
-              <span class="contact-dot"></span>
-              Available to chat
-            </span>
-            <span class="contact-meta-item">
-              Bengaluru · IST
-            </span>
-          </div>
-          <div class="contact-actions">
-            <a class="btn btn-primary" href="mailto:atulmishra1996@gmail.com">atulmishra1996@gmail.com</a>
-            <a class="btn btn-resume" href="assets/Atul_Mishra_Resume.pdf" download="Atul_Mishra_Resume.pdf">Download résumé</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/atul-mishra-96b4a2a3/" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="btn btn-ghost" href="https://github.com/atulmishra1996" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn btn-ghost" href="https://www.hackerrank.com/KILLCODE" target="_blank" rel="noopener">HackerRank</a>
-          </div>
-        </div>
-      </div>
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Let’s connect</h2>
+      <p>
+        Open to conversations on agentic engineering, platform design, and how teams put agents
+        into a real delivery process. Bengaluru · IST.
+      </p>
+      <ul class="contact-list">
+        <li><a href="mailto:atulmishra1996@gmail.com">atulmishra1996@gmail.com</a></li>
+        <li><a href="assets/Atul_Mishra_Resume.pdf" download="Atul_Mishra_Resume.pdf">Download résumé (PDF)</a></li>
+        <li><a href="https://www.linkedin.com/in/atul-mishra-96b4a2a3/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/atulmishra1996" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.hackerrank.com/KILLCODE" target="_blank" rel="noopener">HackerRank</a></li>
+      </ul>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <p>© <span id="year"></span> Atul Mishra · Staff Agentic Engineer, Bengaluru</p>
-      <a href="#top" class="back-top">Back to top ↑</a>
-    </div>
+    <p>© <span id="year"></span> Atul Mishra · Staff Agentic Engineer, Bengaluru</p>
+    <a href="#top">Back to top</a>
   </footer>
 
   <script src="script.js"></script>
   <!-- Privacy-friendly analytics: https://atulmishra1996.goatcounter.com -->
   <script data-goatcounter="https://atulmishra1996.goatcounter.com/count"
-          async src="https://gc.zgo.at/count.js"></script>
+          async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

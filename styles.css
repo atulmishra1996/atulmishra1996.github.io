@@ -362,13 +362,13 @@ strong { font-weight: 650; }
 }
 
 .hero-image {
-  width: 168px;
-  height: 168px;
+  display: block;
+  width: 176px;
+  height: 176px;
+  aspect-ratio: 1;
   border-radius: 50%;
   object-fit: cover;
-  object-position: center 22%;
-  border: 3px solid #e7c7a4;
-  box-shadow: 0 8px 18px rgba(80, 52, 24, 0.12);
+  object-position: center center;
   background: var(--beige-2);
 }
 
